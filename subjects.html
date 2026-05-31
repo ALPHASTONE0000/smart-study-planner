@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subjects | Smart Study Planner</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="subjects">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="App navigation">
+      <div class="sidebar-head"><a class="brand" href="dashboard.html"><img src="assets/brand-mark.svg" alt=""><span class="sidebar-label">Smart Planner</span></a><button class="icon-btn" data-sidebar-toggle aria-label="Collapse sidebar">&#9776;</button></div>
+      <nav class="side-nav">
+        <a class="side-link" href="dashboard.html"><span class="side-icon" data-icon="dashboard"></span><span class="sidebar-label">Dashboard</span></a>
+        <a class="side-link active" href="subjects.html"><span class="side-icon" data-icon="book"></span><span class="sidebar-label">Subjects</span></a>
+        <a class="side-link" href="study-plan.html"><span class="side-icon" data-icon="calendar"></span><span class="sidebar-label">Study Plans</span></a>
+        <a class="side-link" href="analytics.html#progress"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Progress</span></a>
+        <a class="side-link" href="analytics.html"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Analytics</span></a>
+        <a class="side-link" href="settings.html"><span class="side-icon" data-icon="settings"></span><span class="sidebar-label">Settings</span></a>
+      </nav>
+      <div class="sidebar-footer"><strong>Subject balance</strong><p>2 hard subjects need priority this week.</p></div>
+    </aside>
+    <main class="app-main">
+      <header class="topbar"><div class="topbar-left"><button class="icon-btn mobile-menu" data-mobile-menu aria-label="Open navigation">&#9776;</button><div class="search-box"><span data-icon="search"></span><input type="search" placeholder="Search"></div></div><div class="topbar-actions"><button class="icon-btn" aria-label="Notifications">&#9679;</button><button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">&#9680;</button><div class="user-chip"><span class="avatar">SK</span><span>Saeed</span></div></div></header>
+      <div class="page-content">
+        <div class="page-header" data-reveal><div><span class="eyebrow">Subject management</span><h1>Subjects</h1><p>Filter, sort, and monitor exam readiness across every academic workload.</p></div><button class="btn primary">Add Subject</button></div>
+        <section class="kpi-grid"><article class="kpi-card card" data-reveal><span>Hard Subjects</span><strong>2</strong></article><article class="kpi-card card" data-reveal><span>Average Progress</span><strong>73%</strong></article><article class="kpi-card card" data-reveal><span>Nearest Exam</span><strong>8d</strong></article><article class="kpi-card card" data-reveal><span>Weekly Hours</span><strong>22</strong></article></section>
+        <section class="panel" data-reveal>
+          <div class="table-toolbar">
+            <input id="subject-search" type="search" placeholder="Search subjects">
+            <select id="subject-filter" aria-label="Filter by difficulty"><option value="all">All difficulties</option><option value="hard">Hard</option><option value="medium">Medium</option><option value="easy">Easy</option></select>
+            <select id="subject-sort" aria-label="Sort subjects"><option value="exam">Exam date</option><option value="progress">Progress</option><option value="subject">Subject</option></select>
+            <span class="tag" data-result-count>0 subjects shown</span>
+          </div>
+          <div class="table-wrap">
+            <table data-subject-table>
+              <thead><tr><th>Subject</th><th>Difficulty</th><th>Exam Date</th><th>Progress</th><th>Urgency</th><th>Study Hours</th><th>Actions</th></tr></thead>
+              <tbody>
+                <tr class="subject-row" data-subject="Mathematics" data-difficulty="hard" data-progress="58" data-exam="2026-06-12"><td>Mathematics</td><td><span class="tag amber">Hard</span></td><td>Jun 12</td><td><div class="progress-bar"><span style="--value:58%"></span></div></td><td>84</td><td>7h</td><td><div class="action-row"><button class="icon-btn" aria-label="Edit Mathematics">&#9998;</button><button class="icon-btn" aria-label="Delete Mathematics">&times;</button></div></td></tr>
+                <tr class="subject-row" data-subject="Physics" data-difficulty="hard" data-progress="64" data-exam="2026-06-08"><td>Physics</td><td><span class="tag amber">Hard</span></td><td>Jun 8</td><td><div class="progress-bar"><span style="--value:64%"></span></div></td><td>91</td><td>8h</td><td><div class="action-row"><button class="icon-btn" aria-label="Edit Physics">&#9998;</button><button class="icon-btn" aria-label="Delete Physics">&times;</button></div></td></tr>
+                <tr class="subject-row" data-subject="Chemistry" data-difficulty="medium" data-progress="72" data-exam="2026-06-18"><td>Chemistry</td><td><span class="tag cyan">Medium</span></td><td>Jun 18</td><td><div class="progress-bar"><span style="--value:72%"></span></div></td><td>67</td><td>4h</td><td><div class="action-row"><button class="icon-btn" aria-label="Edit Chemistry">&#9998;</button><button class="icon-btn" aria-label="Delete Chemistry">&times;</button></div></td></tr>
+                <tr class="subject-row" data-subject="English" data-difficulty="easy" data-progress="88" data-exam="2026-06-22"><td>English</td><td><span class="tag emerald">Easy</span></td><td>Jun 22</td><td><div class="progress-bar"><span style="--value:88%"></span></div></td><td>42</td><td>2h</td><td><div class="action-row"><button class="icon-btn" aria-label="Edit English">&#9998;</button><button class="icon-btn" aria-label="Delete English">&times;</button></div></td></tr>
+                <tr class="subject-row" data-subject="Computer Science" data-difficulty="medium" data-progress="78" data-exam="2026-06-20"><td>Computer Science</td><td><span class="tag cyan">Medium</span></td><td>Jun 20</td><td><div class="progress-bar"><span style="--value:78%"></span></div></td><td>62</td><td>5h</td><td><div class="action-row"><button class="icon-btn" aria-label="Edit Computer Science">&#9998;</button><button class="icon-btn" aria-label="Delete Computer Science">&times;</button></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Study Planner brand mark</title>
+  <desc id="desc">An indigo academic planner mark with a check and orbit line.</desc>
+  <defs>
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4338CA"/>
+      <stop offset=".55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#g)"/>
+  <path d="M18 20.5c0-2.5 2-4.5 4.5-4.5h19c2.5 0 4.5 2 4.5 4.5v23c0 2.5-2 4.5-4.5 4.5h-19c-2.5 0-4.5-2-4.5-4.5v-23Z" fill="#fff" fill-opacity=".94"/>
+  <path d="M25 27h14M25 34h9" stroke="#4338CA" stroke-width="3" stroke-linecap="round"/>
+  <path d="m26 41 4 4 9-11" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.5 35.5c5.8 8.4 17 13.4 31.5 8.5 7.2-2.4 10.4-6 11.4-8.9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+</svg>

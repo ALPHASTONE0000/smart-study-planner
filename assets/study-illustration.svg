@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Study planning dashboard illustration</title>
+  <desc id="desc">A bright academic dashboard with schedule cards, charts, and study progress.</desc>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="45" x2="627" y2="478" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF6FF"/>
+      <stop offset=".55" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="142" y1="93" x2="568" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <filter id="shadow" x="60" y="40" width="600" height="460" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#1E1B4B" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect x="70" y="40" width="580" height="440" rx="44" fill="url(#bg)"/>
+  <circle cx="613" cy="98" r="28" fill="#F59E0B" opacity=".22"/>
+  <circle cx="118" cy="404" r="42" fill="#10B981" opacity=".16"/>
+  <g filter="url(#shadow)">
+    <rect x="126" y="82" width="468" height="346" rx="28" fill="url(#panel)"/>
+  </g>
+  <rect x="158" y="120" width="136" height="22" rx="11" fill="#1E1B4B"/>
+  <rect x="158" y="158" width="90" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="158" y="190" width="122" height="92" rx="18" fill="#4338CA"/>
+  <path d="M181 250h72" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+  <path d="M181 226h48" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <rect x="306" y="190" width="122" height="92" rx="18" fill="#E0F2FE"/>
+  <path d="M331 252h72" stroke="#06B6D4" stroke-width="8" stroke-linecap="round" opacity=".28"/>
+  <path d="M331 226h52" stroke="#06B6D4" stroke-width="8" stroke-linecap="round"/>
+  <rect x="454" y="190" width="92" height="92" rx="18" fill="#DCFCE7"/>
+  <path d="M477 250h46" stroke="#10B981" stroke-width="8" stroke-linecap="round" opacity=".28"/>
+  <path d="M477 226h32" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+  <rect x="158" y="312" width="388" height="76" rx="20" fill="#FFFFFF"/>
+  <rect x="184" y="335" width="70" height="16" rx="8" fill="#2563EB"/>
+  <rect x="276" y="335" width="104" height="16" rx="8" fill="#CBD5E1"/>
+  <rect x="402" y="335" width="92" height="16" rx="8" fill="#F59E0B"/>
+  <path d="M184 368c34-32 69-4 102-24 30-19 48 6 77-13 28-18 62-15 103 10" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(510 110)">
+    <circle cx="36" cy="36" r="32" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="8"/>
+    <path d="M36 4a32 32 0 0 1 30 43" fill="none" stroke="#4338CA" stroke-width="8" stroke-linecap="round"/>
+    <text x="36" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E1B4B">82%</text>
+  </g>
+  <rect x="438" y="72" width="128" height="54" rx="18" fill="#FFFFFF" opacity=".96"/>
+  <path d="M462 99h58" stroke="#4338CA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M462 114h34" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <rect x="108" y="252" width="86" height="60" rx="18" fill="#FFFFFF" opacity=".98"/>
+  <path d="M130 278h38" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 294h26" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+</svg>

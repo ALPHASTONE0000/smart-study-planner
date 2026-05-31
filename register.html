@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Smart Study Planner</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="register">
+  <main class="auth-shell">
+    <section class="auth-brand-panel">
+      <a class="brand" href="index.html"><img src="assets/brand-mark.svg" alt="">Smart Study Planner</a>
+      <div>
+        <span class="eyebrow" style="color:#bfdbfe">Start structured</span>
+        <h1>Build your first intelligent study plan today.</h1>
+        <p>Add subjects, exam dates, difficulty levels, and available hours to generate a focused schedule.</p>
+      </div>
+      <img src="assets/study-illustration.svg" alt="Academic planning illustration">
+    </section>
+    <section class="auth-card-wrap" aria-labelledby="register-title">
+      <form class="auth-card glass-card" data-auth-form novalidate>
+        <h2 id="register-title">Create account</h2>
+        <p>Your planner starts with a clean academic profile.</p>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name" aria-describedby="name-status">
+          <p class="field-status" id="name-status" data-field-status="name"></p>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-status">
+          <p class="field-status" id="email-status" data-field-status="email"></p>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required autocomplete="new-password" aria-describedby="password-status">
+          <p class="field-status" id="password-status" data-field-status="password"></p>
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" required autocomplete="new-password" aria-describedby="confirm-status">
+          <p class="field-status" id="confirm-status" data-field-status="confirmPassword"></p>
+        </div>
+        <button class="btn primary" type="submit" style="width:100%">Register</button>
+        <p class="form-status" data-form-status></p>
+        <div class="social-grid" aria-label="Social signup placeholders">
+          <button class="social-btn" type="button">Google</button>
+          <button class="social-btn" type="button">Apple</button>
+        </div>
+        <p>Already registered? <a href="login.html">Log in</a></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

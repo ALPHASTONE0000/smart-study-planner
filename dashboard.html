@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Smart Study Planner</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="App navigation">
+      <div class="sidebar-head">
+        <a class="brand" href="dashboard.html"><img src="assets/brand-mark.svg" alt=""><span class="sidebar-label">Smart Planner</span></a>
+        <button class="icon-btn" data-sidebar-toggle aria-label="Collapse sidebar">&#9776;</button>
+      </div>
+      <nav class="side-nav">
+        <a class="side-link active" href="dashboard.html"><span class="side-icon" data-icon="dashboard"></span><span class="sidebar-label">Dashboard</span></a>
+        <a class="side-link" href="subjects.html"><span class="side-icon" data-icon="book"></span><span class="sidebar-label">Subjects</span></a>
+        <a class="side-link" href="study-plan.html"><span class="side-icon" data-icon="calendar"></span><span class="sidebar-label">Study Plans</span></a>
+        <a class="side-link" href="analytics.html#progress"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Progress</span></a>
+        <a class="side-link" href="analytics.html"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Analytics</span></a>
+        <a class="side-link" href="settings.html"><span class="side-icon" data-icon="settings"></span><span class="sidebar-label">Settings</span></a>
+      </nav>
+      <div class="sidebar-footer"><strong>Exam readiness</strong><p>76% prepared across upcoming finals.</p><div class="mini-progress"><span style="--value:76%"></span></div></div>
+    </aside>
+    <main class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu" data-mobile-menu aria-label="Open navigation">&#9776;</button>
+          <div class="search-box"><span data-icon="search"></span><input type="search" placeholder="Search subjects, plans, exams"></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="Notifications">&#9679;</button>
+          <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">&#9680;</button>
+          <div class="user-chip"><span class="avatar">SK</span><span>Saeed</span></div>
+        </div>
+      </header>
+      <div class="page-content">
+        <div class="page-header" data-reveal>
+          <div><span class="eyebrow">Today's command center</span><h1>Good Evening, Saeed</h1><p>4 study blocks planned, Physics exam in 8 days, and Mathematics needs focused revision.</p></div>
+          <button class="btn primary" data-modal-open="#subject-modal">Add Subject</button>
+        </div>
+        <section class="kpi-grid">
+          <article class="kpi-card card" data-reveal><span>Total Subjects</span><strong data-count="8">0</strong></article>
+          <article class="kpi-card card" data-reveal><span>Upcoming Exams</span><strong data-count="5">0</strong></article>
+          <article class="kpi-card card" data-reveal><span>Completed Topics</span><strong data-count="124">0</strong></article>
+          <article class="kpi-card card" data-reveal><span>Study Hours</span><strong data-count="36">0</strong></article>
+        </section>
+        <div class="dashboard-grid">
+          <div class="settings-stack">
+            <section class="panel" data-reveal>
+              <div class="panel-head"><div><h2>Smart Planner</h2><p>Generated weekly timetable from difficulty, urgency, and availability.</p></div><span class="tag emerald">Optimized</span></div>
+              <div class="schedule-grid">
+                <div class="day-column"><h4>Mon</h4><div class="calendar-block study-block">09:00 Calculus<br><span class="tag">High</span></div><div class="calendar-block study-block emerald">16:00 Biology</div></div>
+                <div class="day-column"><h4>Tue</h4><div class="calendar-block study-block amber">10:30 Physics<br><span class="tag amber">Urgent</span></div><div class="calendar-block">18:00 English</div></div>
+                <div class="day-column"><h4>Wed</h4><div class="calendar-block study-block emerald">08:30 Chemistry</div><div class="calendar-block study-block">14:00 CS Lab</div></div>
+                <div class="day-column"><h4>Thu</h4><div class="calendar-block study-block amber">11:00 Physics Past Paper</div><div class="calendar-block">17:00 Review</div></div>
+                <div class="day-column"><h4>Fri</h4><div class="calendar-block study-block">09:30 Mathematics</div><div class="calendar-block study-block emerald">15:30 Flashcards</div></div>
+              </div>
+            </section>
+            <section class="panel" data-reveal>
+              <div class="panel-head"><h2>Subject Focus</h2><button class="btn ghost" data-modal-open="#subject-modal">Add Subject</button></div>
+              <div class="subject-grid">
+                <article class="subject-card card"><div class="subject-card-top"><h3>Mathematics</h3><span class="tag amber">Hard</span></div><p>Exam: Jun 12</p><div class="progress-bar"><span style="--value:58%"></span></div><p>Urgency score: 84</p></article>
+                <article class="subject-card card"><div class="subject-card-top"><h3>Physics</h3><span class="tag amber">Hard</span></div><p>Exam: Jun 8</p><div class="progress-bar"><span style="--value:64%"></span></div><p>Urgency score: 91</p></article>
+                <article class="subject-card card"><div class="subject-card-top"><h3>Computer Science</h3><span class="tag emerald">Medium</span></div><p>Exam: Jun 20</p><div class="progress-bar"><span style="--value:78%"></span></div><p>Urgency score: 62</p></article>
+              </div>
+            </section>
+            <section class="chart-grid" data-reveal>
+              <article class="chart-card card"><h3>Study Hours per Week</h3><canvas id="studyHoursChart"></canvas></article>
+              <article class="chart-card card"><h3>Subject Progress</h3><canvas id="subjectProgressChart"></canvas></article>
+            </section>
+          </div>
+          <aside class="settings-stack">
+            <section class="panel" data-reveal>
+              <div class="panel-head"><h2>Progress Tracking</h2></div>
+              <div class="ring-grid">
+                <div><div class="progress-ring" style="--value:76%;--ring-color:var(--emerald)"><span>76%</span></div><p>Completion</p></div>
+                <div><div class="progress-ring" style="--value:68%;--ring-color:var(--cyan)"><span>36h</span></div><p>Hours studied</p></div>
+                <div><div class="progress-ring" style="--value:42%;--ring-color:var(--amber)"><span>28</span></div><p>Topics left</p></div>
+              </div>
+            </section>
+            <section class="ai-card card" data-reveal>
+              <span class="eyebrow">AI Recommendations</span>
+              <h2>Next best actions</h2>
+              <ul class="ai-list">
+                <li>Focus more on Mathematics problem sets before Friday.</li>
+                <li>Physics exam approaching. Add one past-paper block.</li>
+                <li>Increase study hours this week from 18 to 22.</li>
+              </ul>
+            </section>
+            <section class="chart-card card" data-reveal><h3>Exam Readiness</h3><canvas id="readinessChart"></canvas></section>
+            <section class="chart-card card" data-reveal><h3>Productivity Trends</h3><canvas id="productivityChart"></canvas></section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="subject-modal" role="dialog" aria-modal="true" aria-labelledby="subject-modal-title">
+    <form class="modal" data-subject-form novalidate>
+      <div class="modal-head"><h2 id="subject-modal-title">Add Subject</h2><button class="icon-btn" type="button" data-modal-close aria-label="Close modal">&times;</button></div>
+      <div class="form-group"><label for="subjectName">Subject name</label><input id="subjectName" name="subjectName" required><p class="field-status" data-field-status="subjectName"></p></div>
+      <div class="form-row"><div class="form-group" style="flex:1"><label for="difficulty">Difficulty</label><select id="difficulty" name="difficulty" required><option>Hard</option><option>Medium</option><option>Easy</option></select></div><div class="form-group" style="flex:1"><label for="examDate">Exam date</label><input id="examDate" name="examDate" type="date" required></div></div>
+      <div class="form-group"><label for="hours">Available weekly hours</label><input id="hours" name="hours" type="number" min="1" max="40" required><p class="field-status" data-field-status="hours"></p></div>
+      <button class="btn primary" type="submit">Save Subject</button><p class="form-status" data-form-status></p>
+    </form>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

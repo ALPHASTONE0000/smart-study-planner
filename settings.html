@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | Smart Study Planner</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="settings">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="App navigation">
+      <div class="sidebar-head"><a class="brand" href="dashboard.html"><img src="assets/brand-mark.svg" alt=""><span class="sidebar-label">Smart Planner</span></a><button class="icon-btn" data-sidebar-toggle aria-label="Collapse sidebar">&#9776;</button></div>
+      <nav class="side-nav">
+        <a class="side-link" href="dashboard.html"><span class="side-icon" data-icon="dashboard"></span><span class="sidebar-label">Dashboard</span></a>
+        <a class="side-link" href="subjects.html"><span class="side-icon" data-icon="book"></span><span class="sidebar-label">Subjects</span></a>
+        <a class="side-link" href="study-plan.html"><span class="side-icon" data-icon="calendar"></span><span class="sidebar-label">Study Plans</span></a>
+        <a class="side-link" href="analytics.html#progress"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Progress</span></a>
+        <a class="side-link" href="analytics.html"><span class="side-icon" data-icon="chart"></span><span class="sidebar-label">Analytics</span></a>
+        <a class="side-link active" href="settings.html"><span class="side-icon" data-icon="settings"></span><span class="sidebar-label">Settings</span></a>
+      </nav>
+      <div class="sidebar-footer"><strong>Preferences</strong><p>Schedule engine uses your daily hour limits.</p></div>
+    </aside>
+    <main class="app-main">
+      <header class="topbar"><div class="topbar-left"><button class="icon-btn mobile-menu" data-mobile-menu aria-label="Open navigation">&#9776;</button><div class="search-box"><span data-icon="search"></span><input type="search" placeholder="Search settings"></div></div><div class="topbar-actions"><button class="icon-btn" aria-label="Notifications">&#9679;</button><button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">&#9680;</button><div class="user-chip"><span class="avatar">SK</span><span>Saeed</span></div></div></header>
+      <div class="page-content">
+        <div class="page-header" data-reveal><div><span class="eyebrow">Account control</span><h1>Settings</h1><p>Manage profile, notifications, theme, study preferences, and account options.</p></div></div>
+        <div class="settings-grid">
+          <section class="settings-stack">
+            <form class="panel profile-form" data-settings-form novalidate data-reveal>
+              <h2>Profile settings</h2>
+              <div class="form-row"><div class="form-group" style="flex:1"><label for="fullName">Name</label><input id="fullName" name="fullName" required value="Saeed Khan"><p class="field-status" data-field-status="fullName"></p></div><div class="form-group" style="flex:1"><label for="profileEmail">Email</label><input id="profileEmail" name="profileEmail" type="email" required value="saeed@example.com"><p class="field-status" data-field-status="profileEmail"></p></div></div>
+              <div class="form-group"><label for="school">School or university</label><input id="school" name="school" value="Global Academic Institute"></div>
+              <button class="btn primary" type="submit">Save Profile</button><p class="form-status" data-form-status></p>
+            </form>
+            <section class="panel" data-reveal>
+              <h2>Study preferences</h2>
+              <div class="form-group"><label for="dailyHours">Daily available hours: <span id="hoursValue">4</span></label><input class="study-hours-input" id="dailyHours" type="range" min="1" max="10" value="4" data-live-value="#hoursValue"></div>
+              <div class="form-group"><label for="reminder">Reminder time</label><input id="reminder" type="time" value="18:30"></div>
+              <div class="form-group"><label for="difficultyMode">Planning intensity</label><select id="difficultyMode"><option>Balanced</option><option>Exam sprint</option><option>Low stress</option></select></div>
+            </section>
+          </section>
+          <aside class="settings-stack">
+            <section class="panel" data-reveal>
+              <h2>Notification settings</h2>
+              <div class="task-check"><span>Daily reminders</span><label class="toggle notification-toggle"><input type="checkbox" checked><span></span></label></div>
+              <div class="task-check"><span>Exam urgency alerts</span><label class="toggle notification-toggle"><input type="checkbox" checked><span></span></label></div>
+              <div class="task-check"><span>Weekly reports</span><label class="toggle notification-toggle"><input type="checkbox"><span></span></label></div>
+            </section>
+            <section class="panel" data-reveal>
+              <h2>Theme preferences</h2>
+              <p>Use the app-wide toggle for a restrained dark theme.</p>
+              <button class="btn ghost" data-theme-toggle>Toggle Theme</button>
+            </section>
+            <section class="panel account-card" data-reveal>
+              <h2>Account management</h2>
+              <p>Export planner data, reset mock progress, or prepare account deletion.</p>
+              <div class="form-row"><button class="btn ghost" type="button">Export Data</button><button class="btn ghost" type="button">Reset Progress</button></div>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
